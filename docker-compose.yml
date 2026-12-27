@@ -1,0 +1,11 @@
+# Deliberately vulnerable training apps — LOCALHOST ONLY.
+# Never expose these to a network. They are meant to be hacked.
+services:
+  dvwa:
+    image: vulnerables/web-dvwa
+    ports:
+      - "127.0.0.1:8080:80"
+  juice-shop:
+    image: bkimminich/juice-shop
+    ports:
+      - "127.0.0.1:3000:3000"
